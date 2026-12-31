@@ -1,9 +1,6 @@
 name: Backport Trigger
 
-on:
-  issue_comment:
-    types: [created]
-
+on: workflow_dispatch
 jobs:
   launchBackportBuild:
     runs-on: ubuntu-latest
